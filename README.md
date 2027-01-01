@@ -1,8 +1,8 @@
 ADMIN SERVER PANEL
 Профессиональное управление сервером DayZ в одном окне
 
-Версия 0.6.37 BETA
-Разработчик: BY_KGB_SYN
+Версия 0.6.38 BETA
+Разработано: BY_KGB_SYN
 
 
 О ПРОДУКТЕ
@@ -129,4 +129,4 @@ https://github.com/pavelznec88-eng/Admin-Server-Panel/releases/latest/download/A
 
 
 Admin Server Panel. Ваш сервер под контролем.
-BY_KGB_SYN, 2027
+Разработано: BY_KGB_SYN, 2027
